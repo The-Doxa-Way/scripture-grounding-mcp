@@ -55,6 +55,13 @@
       "observations": [
         "2026-11-15: gates re-rendered from doxa-cns #3050. fixtures/ (the shipped Scripture text) tiers max via config/fleet.yaml maxTierPaths, no longer medium. Max diffs: ONE opus-reviewer pass (prompt 'review-mode max <worktree>'); max-fanout (money/auth/SQL/user data/safety/gate machinery): /code-review max fan-out. attest-review.sh fails closed to max-fanout when it cannot read the tier; tests/attest-review-blocked.test.cjs moved to max-fanout."
       ]
+    },
+    {
+      "name": "ScriptureGroundingClaudeReviewWorkflow",
+      "entityType": "Workflow",
+      "observations": [
+        "2026-12-01 PR #42: claude-code-action bumped v1.0.269 -> v1.0.290. From v1.0.273 the action starts agent sessions in --permission-mode auto unless claude_args sets a mode, so claude_args now pins --permission-mode default (same fix as doxa-discord-bot#34). The workflow is still dead: track_progress:true on a workflow_dispatch-only trigger fails every run; that and 11 other drift findings are in issue #49."
+      ]
     }
   ],
   "relations": []
