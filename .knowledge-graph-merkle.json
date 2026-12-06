@@ -1,5 +1,5 @@
 {
-  "merkleRoot": "0b191942a2e9b447edb3c71204fc36dca7d00aad6b42c6973d126d802149ad66",
+  "merkleRoot": "3f03b2e85112c9d7a5ce61909aeb086adf68eff9e664c71760ed9766cc88725d",
   "observations": [
     {
       "hash": "63a13eb9ffc5ec28d891987ef92b68c9a28dbc2f1aaedc693917be5b6926ac56",
@@ -153,9 +153,41 @@
         "entityType": "Workflow"
       },
       "timestamp": "2026-12-01T15:02:28.651Z"
+    },
+    {
+      "hash": "6dd0e5e5c303a099c248d59b16e92dc34011a6e2fe891107a90d63c47d0a79f3",
+      "entityName": "ScriptureGroundingLandingGatesInfra",
+      "content": "2026-12-06: .github/workflows/claude-code-review.yml deleted (0 successful runs; workflow_dispatch-only, and track_progress is rejected on that event). There is no CI review bot: the local review at the push-review-gate tier is the review, and REVIEW.md (read from the base) carries the repo's failure modes that the deleted prompt held.",
+      "provenance": {
+        "sourceFile": "REVIEW.md",
+        "lineNumber": 1,
+        "lineRange": null,
+        "fileHash": "61c8611e80c5bbc0e18de2bdbd3ef562117bfeac34a6ba217cb028ab13f24514",
+        "totalLines": 45,
+        "extractedAt": "2026-12-06T14:36:10.190Z",
+        "verificationStatus": "verified",
+        "extractedBy": "knowledge-graph-merkle.cjs"
+      },
+      "timestamp": "2026-12-06T14:36:10.191Z"
+    },
+    {
+      "hash": "5cb4eb32c0246c75ad55c9256a60185ef47bbf79686e31a42ee547ca2de596e8",
+      "entityName": "ScriptureGroundingClaudeReviewWorkflow",
+      "content": "2026-12-06: .github/workflows/claude-code-review.yml deleted (0 successful runs; workflow_dispatch-only, and track_progress is rejected on that event). There is no CI review bot: the local review at the push-review-gate tier is the review, and REVIEW.md (read from the base) carries the repo's failure modes that the deleted prompt held.",
+      "provenance": {
+        "sourceFile": "REVIEW.md",
+        "lineNumber": 1,
+        "lineRange": null,
+        "fileHash": "61c8611e80c5bbc0e18de2bdbd3ef562117bfeac34a6ba217cb028ab13f24514",
+        "totalLines": 45,
+        "extractedAt": "2026-12-06T14:36:10.286Z",
+        "verificationStatus": "verified",
+        "extractedBy": "knowledge-graph-merkle.cjs"
+      },
+      "timestamp": "2026-12-06T14:36:10.286Z"
     }
   ],
-  "lastVerified": "2026-11-14T08:56:17.100Z",
+  "lastVerified": "2026-12-06T14:36:02.569Z",
   "version": 1,
-  "lastModified": "2026-12-01T15:02:28.660Z"
+  "lastModified": "2026-12-06T14:36:10.287Z"
 }
