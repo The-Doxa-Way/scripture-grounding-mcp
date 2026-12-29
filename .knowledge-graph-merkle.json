@@ -1,5 +1,5 @@
 {
-  "merkleRoot": "3f03b2e85112c9d7a5ce61909aeb086adf68eff9e664c71760ed9766cc88725d",
+  "merkleRoot": "a7433e6a6b67c6a3c49dfd7045ee5d9339c65750a9b91f8863bf562c04a0c28c",
   "observations": [
     {
       "hash": "63a13eb9ffc5ec28d891987ef92b68c9a28dbc2f1aaedc693917be5b6926ac56",
@@ -185,9 +185,26 @@
         "extractedBy": "knowledge-graph-merkle.cjs"
       },
       "timestamp": "2026-12-06T14:36:10.286Z"
+    },
+    {
+      "hash": "91e38198fc08d9bbde8d871dd0c02eb8eeea2abc2b8c10b833876d27f94a9efa",
+      "entityName": "BenchmarkNotebookDeps",
+      "content": "2026-12-29 PR #67: notebook/requirements.txt pins regex 2026.12.31, not Dependabot's 2026.12.25 (upstream #681: lazy single-char repeat reads past buffer end, can crash on mmap; 2026.12.26 yanked). Dependabot may pick a stale regex release, so check PyPI. No CI installs or runs notebook/ (gitleaks only), and the pins no longer match the 2026-07-27 committed run (commit 460526c), though README still says they do.",
+      "provenance": {
+        "sourceFile": "notebook/requirements.txt",
+        "lineNumber": 14,
+        "lineRange": null,
+        "fileHash": "77e9ecbb9f8891b6746bc7faeac486554272d2a686c54ec637dfa65602708825",
+        "totalLines": 15,
+        "extractedAt": "2026-12-29T16:27:57.339Z",
+        "verificationStatus": "verified",
+        "extractedBy": "knowledge-graph-merkle.cjs",
+        "entityType": "Reference"
+      },
+      "timestamp": "2026-12-29T16:27:57.339Z"
     }
   ],
-  "lastVerified": "2026-12-06T14:36:02.569Z",
+  "lastVerified": "2026-12-29T16:27:59.987Z",
   "version": 1,
-  "lastModified": "2026-12-06T14:36:10.287Z"
+  "lastModified": "2026-12-29T16:27:59.988Z"
 }
