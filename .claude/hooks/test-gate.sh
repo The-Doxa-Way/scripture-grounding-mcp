@@ -53,7 +53,7 @@ is_self() {
 }
 
 code_re='^(src/.+\.(js|ts|mjs|cjs)|scripts/.+\.(js|mjs|cjs|sh))$'
-test_re='^(tests/.+|evals/.+\.test\.js|src/.+\.(test|spec)\.js)$'
+test_re='^(tests/.+|evals/.+\.test\.js|src/.+\.(test|spec)\.js|scripts/.+\.test\.(js|mjs|cjs))$'
 code_exclude_re=''   # empty = nothing excluded
 
 repo="$(printf '%s' "$payload" | jq -r '.tool_input.repo // empty' 2>/dev/null)"
