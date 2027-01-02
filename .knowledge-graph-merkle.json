@@ -1,5 +1,5 @@
 {
-  "merkleRoot": "a7433e6a6b67c6a3c49dfd7045ee5d9339c65750a9b91f8863bf562c04a0c28c",
+  "merkleRoot": "c12c653cfc3866d59e7e941b867f86f50e9fd0c67e1ee56e576dfb91becade51",
   "observations": [
     {
       "hash": "63a13eb9ffc5ec28d891987ef92b68c9a28dbc2f1aaedc693917be5b6926ac56",
@@ -202,9 +202,26 @@
         "entityType": "Reference"
       },
       "timestamp": "2026-12-29T16:27:57.339Z"
+    },
+    {
+      "hash": "bb7911717aeb8c0011ae7e5211e0a33c3034c6900473f374b008becfab43d5ba",
+      "entityName": "ScriptureGroundingSecretFileIgnore",
+      "content": "Since 2027-01-02 (security audit 2027-01-01) the root .gitignore also ignores key files (*.pem, *.p8, *.p12). Env files were already covered by the existing env rules; this change added no env rule. The repo is public, so this guards against committing a local signing key or certificate.",
+      "provenance": {
+        "sourceFile": ".gitignore",
+        "lineNumber": 5,
+        "lineRange": null,
+        "fileHash": "dec219a83b6fc6fafe982806cc422ca19d1924a50890fbf6d063dfa34dc2f3f3",
+        "totalLines": 20,
+        "extractedAt": "2027-01-02T10:42:47.459Z",
+        "verificationStatus": "verified",
+        "extractedBy": "knowledge-graph-merkle.cjs",
+        "entityType": "SecurityReport"
+      },
+      "timestamp": "2027-01-02T10:42:47.463Z"
     }
   ],
   "lastVerified": "2026-12-29T16:27:59.987Z",
   "version": 1,
-  "lastModified": "2026-12-29T16:27:59.988Z"
+  "lastModified": "2027-01-02T10:42:47.472Z"
 }
