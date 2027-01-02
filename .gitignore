@@ -2,6 +2,10 @@ node_modules/
 .env
 .env.*
 *.env
+# Key files (security audit 2027-01-01)
+*.pem
+*.p8
+*.p12
 npm-debug.log*
 .DS_Store
 media/build/frames/
