@@ -23,6 +23,10 @@
 
 - ScriptureGroundingKgFederation — 2026-11-06 (The-Doxa-Way-CNS spec the-doxa-way-control-tower F6): this repo's KG becomes CNS source scripture…
 
+## SecurityReport (1)
+
+- ScriptureGroundingSecretFileIgnore — Since 2027-01-02 (security audit 2027-01-01) the root .gitignore also ignores key files (*.pem, *.p8, *.p12).…
+
 ## System (1)
 
 - FleetGateReviewModes — 2026-11-15: gates re-rendered from doxa-cns #3050. fixtures/ (the shipped Scripture text) tiers max via confi…

@@ -71,6 +71,13 @@
       "observations": [
         "2026-12-29 PR #67: notebook/requirements.txt pins regex 2026.12.31, not Dependabot's 2026.12.25 (upstream #681: lazy single-char repeat reads past buffer end, can crash on mmap; 2026.12.26 yanked). Dependabot may pick a stale regex release, so check PyPI. No CI installs or runs notebook/ (gitleaks only), and the pins no longer match the 2026-07-27 committed run (commit 460526c), though README still says they do."
       ]
+    },
+    {
+      "name": "ScriptureGroundingSecretFileIgnore",
+      "entityType": "SecurityReport",
+      "observations": [
+        "Since 2027-01-02 (security audit 2027-01-01) the root .gitignore also ignores key files (*.pem, *.p8, *.p12). Env files were already covered by the existing env rules; this change added no env rule. The repo is public, so this guards against committing a local signing key or certificate."
+      ]
     }
   ],
   "relations": []
